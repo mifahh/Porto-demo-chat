@@ -25,7 +25,7 @@ Contoh desain aplikasi: https://gradin.co.id/test/vue/mockup
      - Kurang dari 1 menit tampilkan "just now",
      - Hari yg sama, tampilkan HH:mm (e.g 13:05)
      - Beda hari, tampilkan d Mmm (e.g 10 Oct)
-   - Search: berdasarkan nama user, tampilkan hasil search setiap kali keyword berubah (tidak perlu pencet enter / submit)
+   - Search: berdasarkan nama user, tampilkan hasil search setiap kali keyword berubah (onChange)
 4. Halaman detail chat
    - Ketik pesan lalu enter untuk submit chat
    - Pesan yang diketik sendiri muncul sebagai bubble chat di sebelah kanan

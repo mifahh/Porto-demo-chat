@@ -1,5 +1,4 @@
-# Test
-
+buat aplikasi demo chat dengan
 Contoh desain aplikasi: https://gradin.co.id/test/vue/mockup
 
 ## Guidelines:
@@ -8,7 +7,8 @@ Contoh desain aplikasi: https://gradin.co.id/test/vue/mockup
    - Menggunakan Vue 3 + TypeScript + TailwindCSS
    - Tidak perlu simpan chat ke localstorage, tidak masalah chat hilang saat di refresh.
    - UI program pakai bahasa inggris
-   - Warna theme, nama & logo aplikasi terserah, hias sebagus mungkin, buat kita bilang "Wow".
+   - Warna theme samakan dengan sakuga-vfx, dengan nama aplikasi "AnimeChat".
+   - tombol, text input atau component pakai sakuga-vfx pada .agents\skill
    - Gambar profile pakai gambar random person generator (misal: https://randomuser.me).
    - Fitur boleh lebih lengkap daripada contoh desain, tapi tidak boleh kurang.
 2. Halaman Login
@@ -25,7 +25,7 @@ Contoh desain aplikasi: https://gradin.co.id/test/vue/mockup
      - Kurang dari 1 menit tampilkan "just now",
      - Hari yg sama, tampilkan HH:mm (e.g 13:05)
      - Beda hari, tampilkan d Mmm (e.g 10 Oct)
-   - Search: berdasarkan nama user, tampilkan hasil search setiap kali keyword berubah (onChange)
+   - Search: berdasarkan nama user, tampilkan hasil search setiap kali keyword berubah (onChange). tombol search ada pada sebelah kanan nama aplikasi atau logo, ketika klik search logo hilang dan focus ke input text seperti desain.
 4. Halaman detail chat
    - Ketik pesan lalu enter untuk submit chat
    - Pesan yang diketik sendiri muncul sebagai bubble chat di sebelah kanan
@@ -46,7 +46,3 @@ Contoh desain aplikasi: https://gradin.co.id/test/vue/mockup
 
 - responsive
 - unit test
-
-## Disclaimer:
-
-Proyek ini hanyalah fiktif belaka. Desain yang Anda submit menjadi milik Anda sepenuhnya. Silakan digunakan sebagai portfolio untuk melamar ke perusahaan lain atau menjadi proyek Anda sendiri.

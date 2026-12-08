@@ -1,13 +1,20 @@
 <script setup lang="ts"></script>
 
 <template>
-  <div>
-    <img
-      src="https://vitejs.dev/logo.svg"
-      class="logo h-48 p-6"
-      alt="Vue logo"
-    />
-  </div>
+  <router-view v-slot="{ Component }">
+    <transition name="fade" mode="out-in">
+      <component :is="Component" />
+    </transition>
+  </router-view>
 </template>
 
-<style lang="postcss" scoped></style>
+<style scoped>
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.18s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+</style>

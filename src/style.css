@@ -1,5 +1,44 @@
 @tailwind base;
-
 @tailwind components;
-
 @tailwind utilities;
+
+/* AnimeChat theme — colours taken straight from the sakuga-vfx palette (--sk-*).
+   These win over the core's :where(:root) defaults and drive both the Vue UI and
+   the sakuga-vfx custom elements. */
+:root {
+  --sk-ink: #1d1a4a;
+  --sk-dim: #8580b0;
+  --sk-soft: #b8b3ff;
+  --sk-pri: #8f8df7;
+  --sk-pri-ink: #1d1a4a;
+  --sk-acc: #ff5fa8;
+  --sk-track: #c9cbe0;
+  --sk-card: #ffffff;
+
+  --ac-bg: #f7f5ff;
+  --ac-border: #dcd6ff;
+}
+
+html, body, #app {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  color: var(--sk-ink);
+  background: var(--ac-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* keep line lengths comfortable for reading */
+.prose { max-width: 64ch; }
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0;
+}
